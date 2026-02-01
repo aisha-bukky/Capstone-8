@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart Abandonment Dashboard</title>
+    <link rel="stylesheet" href="./dashboard.css" />
+  </head>
+  <body>
+    <!-- Main Container -->
+    <div class="dashboard-container">
+      <!-- Header -->
+      <header>
+        <h1>Cart Recovery Dashboard</h1>
+        <p>Overview of abandoned carts and recovery status.</p>
+      </header>
+
+      <!-- Metrics Section -->
+      <div class="metrics-row">
+        <div class="metric-card">
+          <h3>Total Abandoned</h3>
+          <p class="metric-value">42</p>
+          <p class="metric-sub">Last 7 Days</p>
+        </div>
+        <div class="metric-card">
+          <h3>Revenue Risk</h3>
+          <p class="metric-value">$12,450</p>
+          <p class="metric-sub">Potential Sales</p>
+        </div>
+        <div class="metric-card">
+          <h3>Recovery Rate</h3>
+          <p class="metric-value">18%</p>
+          <p class="metric-sub">Emails Converted</p>
+        </div>
+      </div>
+
+      <!-- Carts Table Section -->
+      <div class="table-section">
+        <h2>Recent Abandoned Carts</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Customer</th>
+              <th>Products</th>
+              <th>Cart Value</th>
+              <th>Time Since</th>
+              <th>Email Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Row 1 -->
+            <tr>
+              <td>
+                <strong>John Doe</strong><br />
+                <span class="email">john@email.com</span>
+              </td>
+              <td>Sneakers, Running Socks</td>
+              <td>$145.00</td>
+              <td>2 hrs ago</td>
+              <td><span class="status red">Not Sent</span></td>
+              <td><button class="action-btn">Send Email</button></td>
+            </tr>
+            <!-- Row 2 -->
+            <tr>
+              <td>
+                <strong>Sarah Smith</strong><br />
+                <span class="email">sarah@email.com</span>
+              </td>
+              <td>Winter Jacket</td>
+              <td>$220.00</td>
+              <td>5 hrs ago</td>
+              <td><span class="status yellow">Pending</span></td>
+              <td><button class="action-btn">View Details</button></td>
+            </tr>
+            <!-- Row 3 -->
+            <tr>
+              <td>
+                <strong>Michael Brown</strong><br />
+                <span class="email">mikeb@email.com</span>
+              </td>
+              <td>Bluetooth Headphones</td>
+              <td>$89.99</td>
+              <td>1 day ago</td>
+              <td><span class="status green">Sent</span></td>
+              <td><button class="action-btn disabled">Resend</button></td>
+            </tr>
+            <!-- Row 4 -->
+            <tr>
+              <td>
+                <strong>Emily Davis</strong><br />
+                <span class="email">emilydavis@email.com</span>
+              </td>
+              <td>Yoga Mat, Water Bottle</td>
+              <td>$55.50</td>
+              <td>2 days ago</td>
+              <td><span class="status green">Recovered</span></td>
+              <td><button class="action-btn disabled">Completed</button></td>
+            </tr>
+            <!-- row 5 -->
+            <tr>
+              <td>
+                <strong>David Wilson</strong><br />
+                <span class="email">davidw123@email.com</span>
+              </td>
+              td
+              <td>Smartwatch</td>
+              <td>$199.99</td>
+              <td>3 days ago</td>
+              <td><span class="status red">Not Sent</span></td>
+              <td><button class="action-btn">Send Email</button></td>
+            </tr>
+            <!-- Row 6 -->
+            <tr>
+              <td>
+                <strong>Linda Johnson</strong><br />
+                <span class="email">lindajohn@email.com</span>
+              </td>
+              <td>Leather Handbag</td>
+              <td>$350.00</td>
+              <td>4 days ago</td>
+              <td><span class="status yellow">Pending</span></td>
+              <td><button class="action-btn">View Details</button></td>
+            </tr>
+            <!-- Row 7 -->
+            <tr>
+              <td>
+                <strong>Matilda Creel</strong><br />
+                <span class="email">lindacreel@email.com</span>
+              </td>
+              <td>Sweat Shirt</td>
+              <td>$150.00</td>
+              <td>4 days ago</td>
+              <td><span class="status yellow">Pending</span></td>
+              <td><button class="action-btn">View Details</button></td>
+            </tr>
+            <!-- Row 8 -->
+            <tr>
+              <td>
+                <strong>Nancy Wheeler</strong><br />
+                <span class="email">nancy453@email.com</span>
+              </td>
+              <td>Hair Brush, Hot Comb</td>
+              <td>$85.00</td>
+              <td>3 hrs ago</td>
+              <td><span class="status red">Not Sent</span></td>
+              <td><button class="action-btn">Send Email</button></td>
+            </tr>
+            <!-- Row 9 -->
+            <tr>
+              <td>
+                <strong>Adeola Abolarin</strong><br />
+                <span class="email">adeolaabola67@email.com</span>
+              </td>
+              <td>Lunch Box, Ceramic Plate</td>
+              <td>$55.50</td>
+              <td>5 days ago</td>
+              <td><span class="status green">Recovered</span></td>
+              <td><button class="action-btn disabled">Completed</button></td>
+            </tr>
+            <!-- Row 10 -->
+            <tr>
+              <td>
+                <strong>Lucas Stone</strong><br />
+                <span class="email">lucasstone@email.com</span>
+              </td>
+              <td>Wireless Headphones</td>
+              <td>$120.00</td>
+              <td>5 days ago</td>
+              <td><span class="status green">Recovered</span></td>
+              <td><button class="action-btn disabled">Completed</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>
